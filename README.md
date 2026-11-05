@@ -6,6 +6,11 @@
 
 ## 阅读入口
 
+- [调研文档总入口](docs/README.md)、[交付清单逐项验收](docs/交付清单与验收.md)。
+- [业务挖掘](docs/业务挖掘.md)、[现场调研分析](docs/现场调研分析.md)。
+- **36组实际问答、72条消息、6个角色**：[访谈MD](docs/访谈记录.md)／[JSON](docs/访谈记录.json)／[CSV](docs/访谈记录.csv)。前27组为发现与补证、后9组为评审和事件情境，重复主题明确标记，不用消息数充当访谈次数。
+- [项目原有资料四份](docs/原始资料/README.md)：research-01—04分别提供HTML原始正文与MD转写，保留合并下载原件和片段哈希。
+- [依据原始资料与访谈重建的现状流程图](docs/现状流程图.md)：14节点、16连线；[SVG](docs/diagrams/现状流程图.svg)、[PNG](docs/diagrams/现状流程图.png)、[Mermaid](docs/diagrams/现状流程图.mmd)、JSON与节点/连线证据CSV。规则和归纳分开标记，不把新方案画成既有流程。
 - [首份平台业务发现报告](docs/01-业务需求发现报告.md)：原样导出的 Markdown，按要求置于 `docs/`。
 - [九阶段评分、标准参考答案与评语](docs/九阶段完成记录.md)、[交付文件哈希清单](results/artifact-manifest.json)。
 - [六角色访谈逐字记录](evidence/访谈逐字记录.md)、[四份案例资料](evidence/澄岳研究院-差旅报销的漫长旅程-四份可核对资料.html)。
@@ -44,6 +49,12 @@ python3 src/expense_review.py data/synthetic-normal.json \
 验证执行23项测试并重复3轮；另外投放冲突版本、实际回退快照并验证恢复。测试夹具和身份均显式标为合成替身。构建与输入哈希见 `results/verification.json`。
 
 当前构建为 `expense-precheck-1.0.1`。根据审核员情境反馈，缺签核改为逐项列出 `confirmed_by`、`signoff_ref`，并复测。另可执行 `python3 incident_drill.py` 复现过期来源的停止、回退与恢复；恢复不把补交状态变为已复核。
+
+调研材料可独立核验：`python3 scripts/validate_research_docs.py`，结果保存在[文档核验记录](results/research-document-validation.json)。`scripts/build_research_docs.py`使用Python标准库从原始报告重新生成访谈三格式、四份资料、证据表和SVG/Mermaid；PNG为SVG的已附渲染预览，源图与预览哈希单独核对。
+
+## 许可与来源
+
+原创代码、分析与图形采用 [MIT License](LICENSE)。[NOTICE](NOTICE.md)单列平台参考产品、课件、原始导出和引用材料的来源；本仓库不改变这些源材料的许可状态。
 
 ## 平台参考产品
 

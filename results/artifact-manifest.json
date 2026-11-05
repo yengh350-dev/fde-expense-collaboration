@@ -5,9 +5,19 @@
     "sha256": "f9c13c9d8415159d3db6cb6cb84687ee08dc86dc4684b6e89e25b7e63c4b9118"
   },
   {
+    "path": "LICENSE",
+    "bytes": 1069,
+    "sha256": "dc96953c83b3afd101e5dcfda66c3ae7270b6e51dca3dc1410e89e5e1db9db68"
+  },
+  {
+    "path": "NOTICE.md",
+    "bytes": 1312,
+    "sha256": "62bacace582fdc6c0644a4ff38cfcc7755811ee5f2e69d657a4b88b89c4b9ec3"
+  },
+  {
     "path": "README.md",
-    "bytes": 4690,
-    "sha256": "316117504d931224796df0cbfe3ac397c0804a9b1dcc2561c52008dfce9dd721"
+    "bytes": 6261,
+    "sha256": "21856aeabd710342dbef08c689be33b2b91cf3a038622288b3069761e66a2fe5"
   },
   {
     "path": "data/synthetic-identity.json",
@@ -80,9 +90,109 @@
     "sha256": "310ff96f526dfc2eb2f841ddab441df2b3034f5fa7acbfc5331f6c2692b8730b"
   },
   {
+    "path": "docs/README.md",
+    "bytes": 1449,
+    "sha256": "349a1943048c23c36cfb33dd00150561b115cbfc334528bba5d786b9b7989426"
+  },
+  {
+    "path": "docs/diagrams/现状流程图.json",
+    "bytes": 13237,
+    "sha256": "317ecd35b646d5de0d0f165489904f94eb8d398cbdaacbd9f3b6f249758a888e"
+  },
+  {
+    "path": "docs/diagrams/现状流程图.mmd",
+    "bytes": 2098,
+    "sha256": "bb6c85f9a85ce72f92a00a38f7062b5769cc09a31d9ada72677997ac98aede57"
+  },
+  {
+    "path": "docs/diagrams/现状流程图.png",
+    "bytes": 366983,
+    "sha256": "18378eea23c0e7d897475083f7b05a394b88d4eb63ef0187eedf07473f2c75b3"
+  },
+  {
+    "path": "docs/diagrams/现状流程图.svg",
+    "bytes": 11705,
+    "sha256": "49d2822ad6e28cdf0ae10c2b121d41ad8f58130056c54813674c38121db27f15"
+  },
+  {
+    "path": "docs/diagrams/现状流程节点证据.csv",
+    "bytes": 2728,
+    "sha256": "16010d645a467f9e5d9a56b400f32fad4ef7d5e5f4091e06625d579a2126e751"
+  },
+  {
+    "path": "docs/diagrams/现状流程连线证据.csv",
+    "bytes": 1381,
+    "sha256": "8a7304262367488f32d268969bbf05ddd79e30edb0551fafb30dc20051416986"
+  },
+  {
+    "path": "docs/业务挖掘.md",
+    "bytes": 7264,
+    "sha256": "3ba342053ff651faba1677149a6799e592109c3467677bc15857b273071fdb55"
+  },
+  {
     "path": "docs/九阶段完成记录.md",
     "bytes": 1717,
     "sha256": "b21f89eca17820fed490daf100ffb60a8766db71ea0607f2528154c58d3276eb"
+  },
+  {
+    "path": "docs/事实证据索引.json",
+    "bytes": 16057,
+    "sha256": "07d6ea5f8a34d67f118fa8b3747d26ce3973bb722cdf1dd24a2bec9ae350bdc4"
+  },
+  {
+    "path": "docs/交付清单与验收.md",
+    "bytes": 2425,
+    "sha256": "d84466f697fc8c04be4c69f3cee82b2648de93868e9c0b10a9c622b143908d72"
+  },
+  {
+    "path": "docs/原始资料/README.md",
+    "bytes": 1475,
+    "sha256": "a1b899874a0e8eb0bd69db9a21bea47957cbf4f8f84806324ded4ff25f855e15"
+  },
+  {
+    "path": "docs/原始资料/research-01-客户简报.html",
+    "bytes": 2404,
+    "sha256": "c120774b8d9ca294db8fb4379df658fa5242a51d28121c366c3e7bd7078e9fec"
+  },
+  {
+    "path": "docs/原始资料/research-01-客户简报.md",
+    "bytes": 2002,
+    "sha256": "a3235cab211902850eb2c42f81ec431875a2d9113f35bd3a3add1196ce56b931"
+  },
+  {
+    "path": "docs/原始资料/research-02-现状信息请求表.html",
+    "bytes": 3470,
+    "sha256": "e8d0e7f1405e057e7780c8451fb89ecca9519077730a91b5753ab4c651643faf"
+  },
+  {
+    "path": "docs/原始资料/research-02-现状信息请求表.md",
+    "bytes": 2913,
+    "sha256": "687b56668f3e8738ac0e36b64fdad584e219fc2f53fe52e248b3a5f198d77e9b"
+  },
+  {
+    "path": "docs/原始资料/research-03-业务发现访谈问题库.html",
+    "bytes": 6879,
+    "sha256": "fe0f94df36638fc144640bc36cb5ce83bd84c836fd5a7e5b78e5a7ad2621ce87"
+  },
+  {
+    "path": "docs/原始资料/research-03-业务发现访谈问题库.md",
+    "bytes": 6193,
+    "sha256": "0e495a4ec4954644cf0b52a1b667a42f3edb23d69be8020dde63700a07369571"
+  },
+  {
+    "path": "docs/原始资料/research-04-利益相关者资料与分工.html",
+    "bytes": 3825,
+    "sha256": "ef4b929b126da5cb69eced1c1b4ae72d3ba5acaceab844ffd824b0ae4ccf8273"
+  },
+  {
+    "path": "docs/原始资料/research-04-利益相关者资料与分工.md",
+    "bytes": 3241,
+    "sha256": "929095be43369e3f226ef658c39aff1bc497550cb7e20e2efe86bdd03a597355"
+  },
+  {
+    "path": "docs/原始资料/来源清单.json",
+    "bytes": 1701,
+    "sha256": "bbd4c9183b6a74efaa50a729c45a0c56a0faf54e7c3d7be751c697b0c4d3a677"
   },
   {
     "path": "docs/平台保存异常.md",
@@ -95,9 +205,34 @@
     "sha256": "5e3c4a8f5469ab8a211ad134ae99f9f2213d1ad567bd74f62ecd027217a18f41"
   },
   {
+    "path": "docs/现场调研分析.md",
+    "bytes": 9232,
+    "sha256": "704d07f72f7271b54a75083eae55940e363d0fae35a438bd40f5d79e05eba664"
+  },
+  {
     "path": "docs/现状流程.md",
-    "bytes": 1164,
-    "sha256": "6cbf42669d4b8d5400929421f89b11c5e5fce881fcf9438fbe403c912d22e19e"
+    "bytes": 359,
+    "sha256": "e9bb779d7337fcac5919bdf117687ada8275826ae9e783c1a1e7a1d36310e3f0"
+  },
+  {
+    "path": "docs/现状流程图.md",
+    "bytes": 8718,
+    "sha256": "eed5e013bb0914b7660c75a0ad743787c30bd4fb590a526446e744555da2d1b7"
+  },
+  {
+    "path": "docs/访谈记录.csv",
+    "bytes": 86271,
+    "sha256": "48320f8b5221d813dcea3a24da0122e31e0287b03683b18ec2d0c8e4a269d9d7"
+  },
+  {
+    "path": "docs/访谈记录.json",
+    "bytes": 113052,
+    "sha256": "29eae2b9659f2932d03e5da30fe6281102874d2614431dbbece472aa8024cc42"
+  },
+  {
+    "path": "docs/访谈记录.md",
+    "bytes": 67292,
+    "sha256": "91410ca493a9d2ab370c3d08ffb74b4e77896c4ba55846290562cbf197ee521b"
   },
   {
     "path": "docs/证据缺口清单.md",
@@ -340,6 +475,11 @@
     "sha256": "e77088c996f5b7f622fa9a161dbcf64224658aea7716215b0fd7e3faa03bf502"
   },
   {
+    "path": "results/flow-render.json",
+    "bytes": 346,
+    "sha256": "8c58377ae3bd38587d0065cb53a04cfc166f42c7e6094e98b6ee384b8d831973"
+  },
+  {
     "path": "results/incident-drill.json",
     "bytes": 4420,
     "sha256": "b216d2ddcdc33ca58ed86487fcc83f4efaf1bb6e79e115862203be5ef8104225"
@@ -348,6 +488,11 @@
     "path": "results/platform-source-test.log",
     "bytes": 339,
     "sha256": "597ee07ed3b38f550bdac5104876de24a205a8e4e9c84aacfbfb6e0b5c430737"
+  },
+  {
+    "path": "results/research-document-validation.json",
+    "bytes": 1185,
+    "sha256": "f831521413d79605182a0c7c6fbc3cbb8f308c5f073db1cb2d4c3447390e90db"
   },
   {
     "path": "results/roi-scenarios.json",
@@ -378,6 +523,16 @@
     "path": "results/verification.json",
     "bytes": 4186,
     "sha256": "b152eb34e07adbeb95cb9c4afd4adc049b632edfe7631df5d4313a13137b9383"
+  },
+  {
+    "path": "scripts/build_research_docs.py",
+    "bytes": 31681,
+    "sha256": "1345d5456cb4080712bc538dbac4f730f12a781ecbc17b56f85541b53e2cb508"
+  },
+  {
+    "path": "scripts/validate_research_docs.py",
+    "bytes": 8907,
+    "sha256": "167a12253333a89e2938f67703ff80c5bdc6478b6c6b420d16d83cda9cf0cbab"
   },
   {
     "path": "src/expense_review.py",
