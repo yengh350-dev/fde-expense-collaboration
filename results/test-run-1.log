@@ -23,6 +23,6 @@ test_timeout (test_review.ReviewTests) ... ok
 test_unavailable (test_review.ReviewTests) ... ok
 
 ----------------------------------------------------------------------
-Ran 23 tests in 0.011s
+Ran 23 tests in 0.009s
 
 OK

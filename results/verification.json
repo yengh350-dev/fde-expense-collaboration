@@ -1,24 +1,24 @@
 {
-  "build": "expense-precheck-1.0.0",
+  "build": "expense-precheck-1.0.1",
   "mode": "synthetic_fixture_no_model",
-  "started_at": "2026-11-05T06:17:09.616344+00:00",
+  "started_at": "2026-11-05T07:10:34.578389+00:00",
   "test_runs": [
     {
       "repeat": 1,
       "exit_code": 0,
-      "seconds": 0.0614,
+      "seconds": 0.0596,
       "log": "results/test-run-1.log"
     },
     {
       "repeat": 2,
       "exit_code": 0,
-      "seconds": 0.0537,
+      "seconds": 0.0504,
       "log": "results/test-run-2.log"
     },
     {
       "repeat": 3,
       "exit_code": 0,
-      "seconds": 0.0506,
+      "seconds": 0.0471,
       "log": "results/test-run-3.log"
     }
   ],
@@ -31,7 +31,7 @@
     "detected": {
       "code": "POLICY_CONFLICT",
       "requirement": "REQ-03",
-      "build": "expense-precheck-1.0.0",
+      "build": "expense-precheck-1.0.1",
       "execution_mode": "synthetic_fixture_no_model",
       "human_required": true,
       "owner": "傅景",
@@ -68,7 +68,7 @@
     "rollback": {
       "code": "READY_FOR_HUMAN_REVIEW",
       "requirement": "REQ-01",
-      "build": "expense-precheck-1.0.0",
+      "build": "expense-precheck-1.0.1",
       "execution_mode": "synthetic_fixture_no_model",
       "human_required": true,
       "owner": "唐映秋",
@@ -122,10 +122,10 @@
     }
   },
   "artifacts": {
-    "src/expense_review.py": "e446b78c55642e1bbcf0ebbc06b34b831b67547dda650d845df225cd45e25a1e",
-    "tests/test_review.py": "7b859c43b5c707ae63fe81fad52c37e72fc9133b04a25dd07c9c8952126e7377",
+    "src/expense_review.py": "09a2b67904cd03706abd40085899ab05c0c3270f6236ce6ec2d337fb785397b0",
+    "tests/test_review.py": "ad696527c797155e3cfc150ca3ece494d2c00ab854e666c4795cffafd2a6056e",
     "data/synthetic-normal.json": "a98e6a354c74884394216e2914a96b5a7cf0fbf1b4d522b0107859807d261e47",
     "data/synthetic-identity.json": "a7b4e555bb917251cba2c4a4664ba08341e127d9de6c3749fb52b5a83175ca08"
   },
-  "finished_at": "2026-11-05T06:17:09.791223+00:00"
+  "finished_at": "2026-11-05T07:10:34.743192+00:00"
 }

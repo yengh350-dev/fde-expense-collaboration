@@ -2,7 +2,7 @@
   "normal": {
     "code": "READY_FOR_HUMAN_REVIEW",
     "requirement": "REQ-01",
-    "build": "expense-precheck-1.0.0",
+    "build": "expense-precheck-1.0.1",
     "execution_mode": "synthetic_fixture_no_model",
     "human_required": true,
     "owner": "唐映秋",
@@ -48,7 +48,7 @@
   },
   "duplicate": {
     "approved": false,
-    "build": "expense-precheck-1.0.0",
+    "build": "expense-precheck-1.0.1",
     "business_write_performed": false,
     "code": "READY_FOR_HUMAN_REVIEW",
     "details": {
@@ -96,7 +96,7 @@
   "timeout": {
     "code": "TIMEOUT",
     "requirement": "REQ-05",
-    "build": "expense-precheck-1.0.0",
+    "build": "expense-precheck-1.0.1",
     "execution_mode": "synthetic_fixture_no_model",
     "human_required": true,
     "owner": "秦芮",
@@ -112,7 +112,7 @@
   "missing": {
     "code": "MISSING_DATA",
     "requirement": "REQ-01",
-    "build": "expense-precheck-1.0.0",
+    "build": "expense-precheck-1.0.1",
     "execution_mode": "synthetic_fixture_no_model",
     "human_required": true,
     "owner": "唐映秋",
@@ -154,7 +154,7 @@
   "conflict": {
     "code": "POLICY_CONFLICT",
     "requirement": "REQ-03",
-    "build": "expense-precheck-1.0.0",
+    "build": "expense-precheck-1.0.1",
     "execution_mode": "synthetic_fixture_no_model",
     "human_required": true,
     "owner": "傅景",
@@ -191,7 +191,7 @@
   "denied": {
     "code": "DENIED",
     "requirement": "REQ-04",
-    "build": "expense-precheck-1.0.0",
+    "build": "expense-precheck-1.0.1",
     "execution_mode": "synthetic_fixture_no_model",
     "human_required": true,
     "owner": "傅景",
@@ -207,7 +207,7 @@
   "unavailable": {
     "code": "UNAVAILABLE",
     "requirement": "REQ-05",
-    "build": "expense-precheck-1.0.0",
+    "build": "expense-precheck-1.0.1",
     "execution_mode": "synthetic_fixture_no_model",
     "human_required": true,
     "owner": "秦芮",
@@ -223,7 +223,7 @@
   "stale": {
     "code": "STALE_SOURCE",
     "requirement": "REQ-05",
-    "build": "expense-precheck-1.0.0",
+    "build": "expense-precheck-1.0.1",
     "execution_mode": "synthetic_fixture_no_model",
     "human_required": true,
     "owner": "秦芮",

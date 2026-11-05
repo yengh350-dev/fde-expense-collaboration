@@ -105,7 +105,9 @@ class ReviewTests(unittest.TestCase):
 
     def test_review_requires_signoff(self):
         self.bundle["snapshot"]["events"][-1]["state"] = "reviewed"
-        self.run_case("MISSING_DATA")
+        out = self.run_case("MISSING_DATA")
+        self.assertEqual(out["details"]["missing"], ["confirmed_by", "signoff_ref"])
+        self.assertEqual(out["owner"], "唐映秋")
 
     def test_signed_observed_review(self):
         self.bundle["snapshot"]["events"][-1].update(state="reviewed", confirmed_by="R001", signoff_ref="SIG-1")

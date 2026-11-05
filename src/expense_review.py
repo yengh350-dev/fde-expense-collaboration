@@ -11,7 +11,7 @@ import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
 
-BUILD = "expense-precheck-1.0.0"
+BUILD = "expense-precheck-1.0.1"
 REQ = {
     "MISSING_DATA": "REQ-01", "ALLOCATION_CONFLICT": "REQ-02",
     "POLICY_CONFLICT": "REQ-03", "DENIED": "REQ-04",
@@ -124,8 +124,10 @@ def check_rules(bundle, identity, now):
                 return result("MISSING_DATA", refs, {"missing": ["event_fields"]})
             if event["state"] not in {"submitted", "supplemented", "initial_checked", "reviewed"}:
                 return result("EVENT_CONFLICT", refs)
-            if event["state"] == "reviewed" and not all(event.get(k) for k in ("confirmed_by", "signoff_ref")):
-                return result("MISSING_DATA", refs, {"missing": ["review_signoff"]})
+            if event["state"] == "reviewed":
+                missing_signoff = [key for key in ("confirmed_by", "signoff_ref") if not event.get(key)]
+                if missing_signoff:
+                    return result("MISSING_DATA", refs, {"missing": missing_signoff})
             if instant(event["at"]) > instant(now):
                 return result("EVENT_CONFLICT", refs)
             if event["id"] in event_ids and event_ids[event["id"]] != event:
